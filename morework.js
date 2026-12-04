@@ -12,7 +12,7 @@ const ALL_PROJECTS = [
         href: 'naturday.html',
         title: 'Naturday Rebrand',
         year: '2025',
-        img: '../project images/box.png',
+        img: '../project images/box-thumb.png',
         imgClass: 'thumbnail-img thumb-scale-105'
     },
     {
