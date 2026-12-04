@@ -44,8 +44,8 @@ const ALL_PROJECTS = [
         href: 'KS-Ranch.html',
         title: 'Kash Soowal Ranch',
         year: '2026',
-        img: '../project images/nobground.png',
-        imgClass: 'thumbnail-img'
+        img: '../project images/kslogoperiod.png',
+        imgClass: 'thumbnail-img thumb-scale-120'
     }
 ];
 
