@@ -13,7 +13,7 @@ const ALL_PROJECTS = [
         title: 'Naturday Rebrand',
         year: '2025',
         img: '../project images/box.png',
-        imgClass: 'thumbnail-img'
+        imgClass: 'thumbnail-img thumb-scale-105'
     },
     {
         slug: 'silvi-materials',
